@@ -11,7 +11,7 @@ const accountSchema = new Schema(
         },
         broker: {
             type: String,
-            enum: ["upstox", "zerodha", "groww"], // add more brokers here later
+            enum: ["upstox", "zerodha", "groww"], // add more brokers here
             required: true,
         },
         accountName: {

@@ -134,6 +134,7 @@ function updateTradeMetrics(trade) {
  * Rebuilds weighted-average trades from chronological broker executions using FIFO.
  */
 export async function processExecutionsFIFO(userId, accountId, options = {}) {
+	//first create mongodb session
 	const ownsSession = !options.session;
 	const session = options.session || (await mongoose.startSession());
 	let transactionStarted = false;
